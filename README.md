@@ -16,7 +16,7 @@ I support Windows and macOS devices, manage endpoints and UniFi networks, and bu
 
 **IT and automation**
 
-![Google Apps Script, UniFi, Mosyle, and NinjaOne icons](assets/it-automation-icons.svg)
+![Google Apps Script, UniFi, Mosyle, and NinjaOne icons](assets/it-automation-icons.svg?v=2)
 
 ## Selected projects
 
