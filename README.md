@@ -2,13 +2,23 @@
 
 I support Windows and macOS devices, manage endpoints and UniFi networks, and build tools to cut down on repetitive IT work. I studied full-stack web development at Nashville Software School.
 
+[Visit my portfolio](https://fletcherjmoore-portfolio-production.up.railway.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/fletcher-moore/)
+
+## Skills
+
 **Languages and web fundamentals**
 
-![JavaScript, TypeScript, Python, C#, SQL, HTML, and CSS](assets/language-badges.svg)
+![Language icons for JavaScript, TypeScript, Python, C#, HTML, and CSS](https://skillicons.dev/icons?i=js,ts,py,cs,html,css)
 
-**Other tools** · Google Apps Script, UniFi
+JavaScript, TypeScript, Python, C#, HTML, CSS, and SQL
 
-[Visit my portfolio](https://fletcherjmoore-portfolio-production.up.railway.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/fletcher-moore/)
+**Frameworks and platforms**
+
+![Stack icons for React, Next.js, Node.js, .NET, and PostgreSQL](https://skillicons.dev/icons?i=react,nextjs,nodejs,dotnet,postgres)
+
+React, Next.js, Node.js, .NET, and PostgreSQL
+
+**IT and automation** · Google Apps Script and UniFi
 
 ## Selected projects
 
