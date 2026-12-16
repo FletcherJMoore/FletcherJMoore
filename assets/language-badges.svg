@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="65" viewBox="0 0 338 65" role="img" aria-labelledby="title">
+<title id="title">JavaScript, TypeScript, Python, C#, SQL, HTML, CSS</title>
+<style>
+:root{--warm-bg:#352a17;--warm-ink:#f6d994;--warm-edge:#6e5730;--blue-bg:#172f40;--blue-ink:#b9e2ff;--blue-edge:#365a71;--teal-bg:#142f30;--teal-ink:#abebdb;--teal-edge:#38615c;--violet-bg:#292540;--violet-ink:#dfd2ff;--violet-edge:#53486e}
+.warm{--bg:var(--warm-bg);--ink:var(--warm-ink);--edge:var(--warm-edge)}
+.blue{--bg:var(--blue-bg);--ink:var(--blue-ink);--edge:var(--blue-edge)}
+.teal{--bg:var(--teal-bg);--ink:var(--teal-ink);--edge:var(--teal-edge)}
+.violet{--bg:var(--violet-bg);--ink:var(--violet-ink);--edge:var(--violet-edge)}
+rect{fill:var(--bg);stroke:var(--edge)}
+text{fill:var(--ink);font:600 13px system-ui,sans-serif}
+</style>
+<g transform="translate(1 1)" class="warm"><rect width="112" height="27" rx="7"/><text x="56" y="18" text-anchor="middle">JavaScript</text></g>
+<g transform="translate(121 1)" class="blue"><rect width="117" height="27" rx="7"/><text x="58.5" y="18" text-anchor="middle">TypeScript</text></g>
+<g transform="translate(246 1)" class="teal"><rect width="91" height="27" rx="7"/><text x="45.5" y="18" text-anchor="middle">Python</text></g>
+<g transform="translate(1 36)" class="violet"><rect width="69" height="27" rx="7"/><text x="34.5" y="18" text-anchor="middle">C#</text></g>
+<g transform="translate(78 36)" class="blue"><rect width="68" height="27" rx="7"/><text x="34" y="18" text-anchor="middle">SQL</text></g>
+<g transform="translate(154 36)" class="warm"><rect width="94" height="27" rx="7"/><text x="47" y="18" text-anchor="middle">HTML</text></g>
+<g transform="translate(256 36)" class="teal"><rect width="81" height="27" rx="7"/><text x="40.5" y="18" text-anchor="middle">CSS</text></g>
+</svg>
