@@ -1,15 +1,19 @@
 # ![Fletcher Moore — IT support, web development, and automation](assets/profile-header.svg)
 
-I work in IT support and build web apps and automations. I provide Tier 1 and Tier 2 support for Windows and macOS, help manage endpoints, and maintain UniFi networks. I studied full-stack web development at Nashville Software School and use JavaScript, Python, and Google Apps Script to automate repetitive work.
+I support Windows and macOS devices, manage endpoints and UniFi networks, and build tools to cut down on repetitive IT work. I studied full-stack web development at Nashville Software School.
 
-[Portfolio](https://fletcherjmoore-portfolio-production.up.railway.app/) · [LinkedIn](https://www.linkedin.com/in/fletcher-moore/)
+**Tools I use** · JavaScript, Python, Google Apps Script, UniFi
+
+[Visit my portfolio](https://fletcherjmoore-portfolio-production.up.railway.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/fletcher-moore/)
 
 ## Selected projects
 
-- [Huddle Game Hub](https://github.com/FletcherJMoore/Huddle-Game-Hub) — Plan game nights with friends, vote on what to play, and RSVP to sessions.
-- [Tempo](https://github.com/FletcherJMoore/Tempo) — Chrome extension that turns a recorded browser workflow into an editable guide with annotated screenshots.
-- [Portfolio](https://github.com/FletcherJMoore/FletcherJMoore-Portfolio) — Personal site built with Next.js and PostgreSQL, with a Google sign-in protected admin panel.
-- [DeckVault](https://github.com/FletcherJMoore/DeckVault) — App for trading-card collectors to track cards, organize decks, and list cards for sale.
+| Project | What it does |
+| --- | --- |
+| **[Huddle Game Hub](https://github.com/FletcherJMoore/Huddle-Game-Hub)** | Helps friends vote on games and RSVP to game nights.<br>`React` `Node.js` `PostgreSQL` |
+| **[Tempo](https://github.com/FletcherJMoore/Tempo)** | Records browser workflows and turns them into editable guides with annotated screenshots.<br>`Chrome extension` `React` `TypeScript` |
+| **[Portfolio](https://github.com/FletcherJMoore/FletcherJMoore-Portfolio)** | Shows my work and gives me a private admin panel to update the site.<br>`Next.js` `Prisma` `PostgreSQL` |
+| **[DeckVault](https://github.com/FletcherJMoore/DeckVault)** | Helps trading-card collectors track cards, organize decks, and list cards for sale.<br>`Next.js` `JavaScript` |
 
 ## Contributions
 
