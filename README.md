@@ -18,7 +18,11 @@ JavaScript, TypeScript, Python, C#, HTML, CSS, and SQL
 
 React, Next.js, Node.js, .NET, and PostgreSQL
 
-**IT and automation** · Google Apps Script and UniFi
+**IT and automation**
+
+<img width="40" height="40" alt="Google Apps Script" src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_Apps_Script.svg"> <img width="40" height="40" alt="UniFi" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/unifi.svg">
+
+Google Apps Script and UniFi
 
 ## Selected projects
 
