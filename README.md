@@ -17,4 +17,4 @@ I work in IT support and build web apps and automations. I provide Tier 1 and Ti
 
 *Snapshot from December 16, 2026.*
 
-[Live contribution activity](https://github.com/FletcherJMoore#js-contribution-activity) · [Pull requests](https://github.com/search?q=is%3Apr+author%3AFletcherJMoore&type=pullrequests) · [Issues](https://github.com/search?q=is%3Aissue+author%3AFletcherJMoore&type=issues)
+[Live contribution activity](https://github.com/FletcherJMoore#js-contribution-activity)
