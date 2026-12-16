@@ -8,21 +8,15 @@ I support Windows and macOS devices, manage endpoints and UniFi networks, and bu
 
 **Languages and web fundamentals**
 
-![Language icons for JavaScript, TypeScript, Python, C#, HTML, and CSS](https://skillicons.dev/icons?i=js,ts,py,cs,html,css)
-
-JavaScript, TypeScript, Python, C#, HTML, CSS, and SQL
+<img alt="JavaScript, TypeScript, Python, C#, HTML, and CSS" src="https://skillicons.dev/icons?i=js,ts,py,cs,html,css"><img alt="SQL" src="assets/sql-icon.svg">
 
 **Frameworks and platforms**
 
 ![Stack icons for React, Next.js, Node.js, .NET, and PostgreSQL](https://skillicons.dev/icons?i=react,nextjs,nodejs,dotnet,postgres)
 
-React, Next.js, Node.js, .NET, and PostgreSQL
-
 **IT and automation**
 
 ![Google Apps Script and UniFi icons](assets/it-automation-icons.svg)
-
-Google Apps Script and UniFi
 
 ## Selected projects
 
