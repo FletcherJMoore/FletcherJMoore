@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="218" viewBox="0 0 760 218" role="img" aria-labelledby="title desc">
+<title id="title">Fletcher Moore</title>
+<desc id="desc">IT support, web development, and automation.</desc>
+<style>:root{--surface:#081e24;--edge:#2c555e;--ink:#eefaf8;--muted:#a8c7cb;--accent:#83e7d4;--gold:#f4cc83;--grid:#1b3740;--l1:#226e70;--l2:#2a9990;--l3:#54bdac} text{font-family:system-ui,sans-serif}
+
+.signal{animation:signal 1.8s cubic-bezier(.22,1,.36,1) both;stroke-dasharray:1}
+.node{animation:node .45s ease-out 1.05s both}
+@keyframes signal{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes node{from{opacity:.25}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.signal,.node{animation:none}}
+</style>
+<rect x="1" y="1" width="758" height="216" rx="15" fill="var(--surface)" stroke="var(--edge)" stroke-width="2"/>
+<defs><clipPath id="edge"><rect x="2" y="2" width="756" height="214" rx="14"/></clipPath></defs>
+<g clip-path="url(#edge)" fill="none">
+  <path d="M544 1v216m32-216v216m32-216v216m32-216v216m32-216v216m32-216v216m32-216v216M533 45h226M533 77h226m-226 32h226m-226 32h226m-226 32h226" stroke="var(--grid)"/>
+  <path d="M553 173h52l34-32h35l32-64h54M576 217v-44m64 44v-76m64 76V77" stroke="var(--edge)" stroke-width="2"/>
+  <path class="signal" d="M553 173h52l34-32h35l32-64h54" pathLength="1" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="node" fill="var(--gold)">
+    <circle cx="553" cy="173" r="4"/><circle cx="639" cy="141" r="4"/><circle cx="706" cy="77" r="5"/>
+  </g>
+</g>
+<rect x="36" y="40" width="32" height="3" rx="1.5" fill="var(--gold)"/>
+<text x="34" y="110" fill="var(--ink)" font-size="62" font-weight="720" letter-spacing="-2">Fletcher Moore</text>
+<text x="37" y="155" fill="var(--muted)" font-size="24">IT support, web development, and automation</text>
+</svg>
